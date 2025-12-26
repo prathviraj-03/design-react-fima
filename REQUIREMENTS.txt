@@ -1,0 +1,124 @@
+# Panto Furniture - Requirements & Setup Guide
+
+## Prerequisites
+
+Before running this project locally, ensure you have the following installed:
+
+### 1. Node.js (Required)
+   - Version: 16.x or higher (recommended: 18.x or 20.x)
+   - Download: https://nodejs.org/
+
+### 2. npm (Comes with Node.js)
+   - Version: 8.x or higher
+
+### 3. Git (Optional, for cloning)
+   - Download: https://git-scm.com/
+
+---
+
+## Installation Steps
+
+1. **Clone or download the project**
+   ```bash
+   cd panto-furniture
+   ```
+
+2. **Install dependencies**
+   ```bash
+   npm install
+   ```
+
+3. **Start the development server**
+   ```bash
+   npm start
+   ```
+
+4. **Open in browser**
+   - The app will automatically open at: http://localhost:3000
+
+---
+
+## Project Dependencies
+
+### Production Dependencies:
+- react: ^19.2.3
+- react-dom: ^19.2.3
+- react-icons: ^5.5.0
+- react-scripts: 5.0.1
+- web-vitals: ^2.1.4
+
+### Development Dependencies:
+- tailwindcss: ^3.4.1
+- postcss: ^8.4.33
+- autoprefixer: ^10.4.17
+
+---
+
+## Available Scripts
+
+| Command         | Description                                    |
+|-----------------|------------------------------------------------|
+| `npm start`     | Runs the app in development mode               |
+| `npm run build` | Builds the app for production                  |
+| `npm test`      | Launches the test runner                       |
+
+---
+
+## Assets Required
+
+Add the following images to `public/assets/` folder:
+
+### Hero Section:
+- hero1.jpeg, hero2.jpeg, hero3.jpeg
+
+### Best Selling Products:
+- Chair: c1.jpg, c2.jpg, c3.jpg, c4.jpg
+- Beds: b1.jpg, b2.jpg, b3.jpg, b4.jpg
+- Sofa: s1.jpg, s2.jpg, s3.jpg, s4.jpg
+- Lamp: l1.jpg, l2.jpg, l3.jpg, l4.jpg
+
+### Experience Section:
+- exp.jpg
+
+### Materials Section:
+- d1.jpg, d2.jpg, d3.jpg
+
+### Testimonials Section:
+- Background: t1.jpg, t2.jpg, t3.jpg
+- Avatars: a1.jpg, a2.jpg, a3.jpg
+
+---
+
+## Tech Stack
+
+- **Frontend:** React 19
+- **Styling:** Tailwind CSS 3.4
+- **Icons:** React Icons
+- **Build Tool:** Create React App
+
+---
+
+## Troubleshooting
+
+### If `npm install` fails:
+```bash
+npm cache clean --force
+npm install
+```
+
+### If Tailwind styles are not applied:
+```bash
+npm run build
+npm start
+```
+
+### Port already in use:
+```bash
+# Windows
+netstat -ano | findstr :3000
+taskkill /PID <PID> /F
+
+# Mac/Linux
+lsof -i :3000
+kill -9 <PID>
+```

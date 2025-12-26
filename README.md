@@ -1,70 +1,139 @@
-# Getting Started with Create React App
+# 🪑 Panto Furniture
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+A modern, minimalistic furniture e-commerce landing page built with React and Tailwind CSS.
 
-## Available Scripts
+![Panto Furniture Screenshot](public/assets/sss.png)
 
-In the project directory, you can run:
+---
 
-### `npm start`
+## ✨ About The Project
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+**Panto** is a beautifully designed furniture website that showcases a premium collection of modern furniture. The design emphasizes minimalism, elegance, and user experience with smooth animations, responsive layouts, and a clean aesthetic.
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+### 🎯 Key Features
 
-### `npm test`
+- 🖼️ **Hero Section** - Auto-rotating background slideshow with smooth transitions
+- 🛋️ **Product Catalog** - Categorized products (Chair, Beds, Sofa, Lamp) with tab filtering
+- ⭐ **Best Selling Products** - Interactive product cards with ratings and add-to-cart
+- 💬 **Customer Testimonials** - Beautiful review cards with customer photos
+- 📱 **Fully Responsive** - Optimized for mobile, tablet, and desktop
+- 🎨 **Modern UI/UX** - Clean, minimalistic design with smooth hover effects
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+---
 
-### `npm run build`
+## 🛠️ Tech Stack
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+| Technology | Purpose |
+|------------|---------|
+| ![React](https://img.shields.io/badge/React-19.2-61DAFB?style=flat&logo=react&logoColor=white) | Frontend Framework |
+| ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-3.4-38B2AC?style=flat&logo=tailwind-css&logoColor=white) | Styling |
+| ![React Icons](https://img.shields.io/badge/React_Icons-5.5-E91E63?style=flat&logo=react&logoColor=white) | Icon Library |
+| ![JavaScript](https://img.shields.io/badge/JavaScript-ES6+-F7DF1E?style=flat&logo=javascript&logoColor=black) | Programming Language |
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+---
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+## 📁 Project Structure
 
-### `npm run eject`
+```
+panto-furniture/
+├── public/
+│   └── assets/          # Images (hero, products, testimonials)
+├── src/
+│   ├── components/
+│   │   ├── Header/      # Navigation & cart
+│   │   ├── Hero/        # Hero section with slideshow
+│   │   ├── WhyChooseUs/ # Features section
+│   │   ├── BestSelling/ # Product catalog with tabs
+│   │   ├── Experience/  # Experience showcase
+│   │   ├── Materials/   # Materials gallery
+│   │   ├── Testimonials/# Customer reviews
+│   │   └── Footer/      # Footer links
+│   ├── App.js           # Main app component
+│   └── index.css        # Tailwind imports
+├── tailwind.config.js   # Tailwind configuration
+└── package.json         # Dependencies
+```
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+---
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+## 🚀 Getting Started
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+### Prerequisites
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+- Node.js 16.x or higher
+- npm 8.x or higher
 
-## Learn More
+### Installation
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+1. **Clone the repository**
+   ```bash
+   git clone https://github.com/yourusername/panto-furniture.git
+   cd panto-furniture
+   ```
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+2. **Install dependencies**
+   ```bash
+   npm install
+   ```
 
-### Code Splitting
+3. **Start the development server**
+   ```bash
+   npm start
+   ```
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+4. **Open in browser**
+   ```
+   http://localhost:3000
+   ```
 
-### Analyzing the Bundle Size
+---
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
+## 📜 Available Scripts
 
-### Making a Progressive Web App
+| Command | Description |
+|---------|-------------|
+| `npm start` | Run development server |
+| `npm run build` | Build for production |
+| `npm test` | Run tests |
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
+---
 
-### Advanced Configuration
+## 🎨 Design Highlights
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
+- **Color Palette**: Dark navy (#1A1A2E), Orange accent (#F5A623), Clean whites
+- **Typography**: Poppins for headings, Inter for body text
+- **Animations**: Smooth transitions, hover effects, auto-sliding hero
+- **Layout**: CSS Grid & Flexbox for responsive design
 
-### Deployment
+---
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
+## 📸 Screenshots
 
-### `npm run build` fails to minify
+### Hero Section
+Auto-rotating background with centered content and search functionality.
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+### Product Catalog
+Tab-based filtering with hover animations on product cards.
+
+### Testimonials
+Beautiful review cards with gradient overlays and customer avatars.
+
+---
+
+## 📝 License
+
+This project is for educational purposes.
+
+---
+
+## 🤝 Acknowledgments
+
+- Design inspiration from modern furniture websites
+- Icons from [React Icons](https://react-icons.github.io/react-icons/)
+- Fonts from [Google Fonts](https://fonts.google.com/)
+
+---
+
+<p align="center">
+  Made with ❤️ using React & Tailwind CSS
+</p>

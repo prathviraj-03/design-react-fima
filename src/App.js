@@ -1,6 +1,4 @@
 import React from 'react';
-import { ThemeProvider } from 'styled-components';
-import { theme, GlobalStyles } from './styles';
 import {
   Header,
   Hero,
@@ -14,8 +12,7 @@ import {
 
 function App() {
   return (
-    <ThemeProvider theme={theme}>
-      <GlobalStyles />
+    <>
       <Header />
       <main>
         <Hero />
@@ -26,7 +23,7 @@ function App() {
         <Testimonials />
       </main>
       <Footer />
-    </ThemeProvider>
+    </>
   );
 }
 
